@@ -1,75 +1,44 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+  <title>Ma première page</title>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ma page d'accueil</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      margin: 0;
-      padding: 0;
-      line-height: 1.6;
-      color: #333;
-    }
-
-    header {
-      background-color: #2c3e50;
-      color: white;
-      text-align: center;
-      padding: 40px 20px;
-    }
-
-    main {
-      max-width: 800px;
-      margin: 0 auto;
-      padding: 20px;
-    }
-
-    section {
-      margin-bottom: 30px;
-    }
-
-    h2 {
-      color: #2c3e50;
-      border-bottom: 2px solid #2c3e50;
-      padding-bottom: 5px;
-    }
-
-    footer {
-      background-color: #ecf0f1;
-      text-align: center;
-      padding: 15px;
-      font-size: 0.9em;
-    }
-  </style>
 </head>
 <body>
-
-  <header>
-    <h1>Bienvenue sur mon site</h1>
-  </header>
-
-  <main>
+<header>
+  <nav><a href="#en-bas">En bas...</a></nav>
+</header>
+<main>
+  <h1>Ma jolie page Web</h1>
+  <section>
+    <h2>Première section</h2>
+      <img 
+      src="https://upload.wikimedia.org/wikipedia/commons/6/66/Logo_cnam.gif"
+      alt="Logo de type texte en police fine affichant le cnam"
+      title="Logotype du Cnam">
+      <img 
+      src="images/logo-cnam.gif"
+      alt="Logo de type texte en police fine affichant le cnam"
+      title="Logotype du Cnam">
+      <!-- Je fais une démo-->
+  </section>
     <section>
-      <h2>Rubrique 1 : Présentation</h2>
-      <p>Ici, vous pouvez présenter votre site, votre activité ou vous-même.</p>
-    </section>
-
-    <section>
-      <h2>Rubrique 2 : Services</h2>
-      <p>Décrivez ici les services ou les produits que vous proposez.</p>
-    </section>
-
-    <section>
-      <h2>Rubrique 3 : Contact</h2>
-      <p>Indiquez ici vos coordonnées : e-mail, téléphone ou adresse.</p>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Mon site. Tous droits réservés.</p>
-  </footer>
-
+    <h2>Deuxième section</h2>
+    <p>
+      On fait une formation à l' 
+      <abbr title="Institut national des techniques de la documentation">INTD</abbr> 
+      qui est au <strong><a href="https://www.cnam.fr/">Cnam</a></strong>. 
+      Les <a href="https://fr.wikipedia.org/wiki/Conservatoire_national_des_arts_et_m%C3%A9tiers#Missions">missions du Cnam</a> sont diverses, mais incluent de faire bosser les gens tard le soir.
+      Paragraphe de texte, <em>début de l'emphase</em>
+      Fin de paragraphe. La balise <mark>mark</mark> fait du visuel stabilo ++.
+    </p>
+    <p>
+      Lorem ipsum dolor asseoir amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit ese cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, ensoleillé dans culpa qui officia désérunt mollit anim id est laborum.
+    </p>
+  </section>
+</main>  
+<footer id="en-bas">
+    <p>on arrive ici...</p>
+</footer>
 </body>
 </html>
